@@ -1,0 +1,5 @@
+{
+    "genieai.enableConversationHistory": true,
+    "genieai.response.showNotification": true,
+    "genieai.promptPrefix.customPrompt2-enabled": true
+}
