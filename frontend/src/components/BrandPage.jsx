@@ -3,16 +3,16 @@ import ProductCard from './ProductCard';
 import { Home, ChevronRight, ShieldCheck, Sparkles, SlidersHorizontal, X } from 'lucide-react';
 
 const BRAND_IMAGES = {
-  "CeraVe": "/offline-images/b53ab15481f497d931bb.jpg",
-  "The Ordinary": "/offline-images/3d1c9350e82c5566b18e.jpg",
-  "Cosrx": "/offline-images/767bac43778a018c9e65.jpg",
-  "Beauty of Joseon": "/offline-images/c525479bbd17eb055129.png",
-  "L'Oreal Paris": "/offline-images/15b4f1aeeaa7d4cd209e.png",
-  "Maybelline New York": "/offline-images/944eb36a26d94b5d539e.webp",
-  "Anua": "/offline-images/e0810c526bfce113b14c.jpg",
-  "Nivea": "/offline-images/dacb9f527d5f2f33b463.png",
-  "Garnier": "/offline-images/365973de459d2c9de7b4.jpg",
-  "Laneige": "/offline-images/e4650e12f5a38d9124a3.jpg",
+  "CeraVe": "./offline-images/b53ab15481f497d931bb.jpg",
+  "The Ordinary": "./offline-images/3d1c9350e82c5566b18e.jpg",
+  "Cosrx": "./offline-images/767bac43778a018c9e65.jpg",
+  "Beauty of Joseon": "./offline-images/c525479bbd17eb055129.png",
+  "L'Oreal Paris": "./offline-images/15b4f1aeeaa7d4cd209e.png",
+  "Maybelline New York": "./offline-images/944eb36a26d94b5d539e.webp",
+  "Anua": "./offline-images/e0810c526bfce113b14c.jpg",
+  "Nivea": "./offline-images/dacb9f527d5f2f33b463.png",
+  "Garnier": "./offline-images/365973de459d2c9de7b4.jpg",
+  "Laneige": "./offline-images/e4650e12f5a38d9124a3.jpg",
 };
 
 const BRAND_DETAILS = {
@@ -99,7 +99,7 @@ export default function BrandPage({
     origin: "Imported"
   };
 
-  const brandImg = BRAND_IMAGES[brandName] || '/offline-images/05021180948dd57eea7f.jpg';
+  const brandImg = BRAND_IMAGES[brandName] || './offline-images/05021180948dd57eea7f.jpg';
 
   // Products from this brand
   let brandProducts = products.filter(p => p?.brand?.toLowerCase() === brandName?.toLowerCase());
@@ -151,7 +151,7 @@ export default function BrandPage({
               className="w-full h-full object-cover rounded-xl"
               onError={(e) => {
                 e.target.onerror = null;
-                e.target.src = '/offline-images/05021180948dd57eea7f.jpg';
+                e.target.src = './offline-images/05021180948dd57eea7f.jpg';
               }}
             />
           </div>

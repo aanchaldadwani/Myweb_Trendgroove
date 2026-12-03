@@ -8,7 +8,7 @@ export default function HeroSlider({ onShopNow }) {
       title: "Pakistan's Most Loved Beauty Store",
       subtitle: "100% Original Cosmetics, Skincare & Fragrances",
       offer: "UP TO 40% OFF ON BESTSELLERS",
-      bgImage: "/offline-images/e4692754c7b58392f5a0.jpg",
+      bgImage: "./offline-images/e4692754c7b58392f5a0.jpg",
       cta: "Shop Bestsellers Now",
       badge: "Free Shipping Over Rs. 2,999"
     },
@@ -17,7 +17,7 @@ export default function HeroSlider({ onShopNow }) {
       title: "Dermatologist Approved Skincare",
       subtitle: "CeraVe, The Ordinary, Cosrx, Anua & Beauty of Joseon",
       offer: "PAY IN 3 EASY INSTALLMENTS WITH BAADMAY",
-      bgImage:  "/offline-images/hero-skincare.jpg",
+      bgImage:  "./offline-images/hero-skincare.png",
       cta: "Explore Skincare",
       badge: "Pay 1/3 Now, Rest Later"
     },
@@ -26,7 +26,7 @@ export default function HeroSlider({ onShopNow }) {
       title: "Luxury Fragrance & Body Mists",
       subtitle: "Victoria's Secret, Bath & Body Works & Arabian Ouds",
       offer: "BUY 2 GET EXTRA 15% OFF",
-      bgImage: "/offline-images/bb127d0ed83f38f88f30.jpg",
+      bgImage: "./offline-images/bb127d0ed83f38f88f30.jpg",
       cta: "Discover Perfumes",
       badge: "Exclusive Fragrance Deals"
     }

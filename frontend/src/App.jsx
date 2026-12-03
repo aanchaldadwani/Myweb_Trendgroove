@@ -20,6 +20,7 @@ import FAQSection from './components/FAQSection';
 import Footer from './components/Footer';
 
 import { FALLBACK_PRODUCTS } from './data/fallbackProducts';
+import { API_URL, apiEnabled } from './config';
 import { Filter, SlidersHorizontal, Search, RefreshCw, X, Sparkles } from 'lucide-react';
 
 export default function App() {
@@ -89,8 +90,13 @@ export default function App() {
 
   // Fetch products from Python REST API endpoint
   useEffect(() => {
+    if (!apiEnabled) {
+      setProducts(FALLBACK_PRODUCTS);
+      setLoading(false);
+      return;
+    }
     setLoading(true);
-    fetch('http://localhost:5000/api/products')
+    fetch(`${API_URL}/api/products`)
       .then((res) => res.json())
       .then((data) => {
         if (data.products && data.products.length > 0) {

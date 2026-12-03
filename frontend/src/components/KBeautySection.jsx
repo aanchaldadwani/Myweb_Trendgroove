@@ -56,11 +56,11 @@ export default function KBeautySection({
         {/* K-Beauty Banner */}
         <div className="rounded-2xl overflow-hidden mb-8 relative h-36 sm:h-48 bg-gradient-to-r from-pink-900 to-slate-900 shadow-lg">
           <img
-            src="/offline-images/8985a8df02a817cb0fdb.jpg"
+            src="./offline-images/8985a8df02a817cb0fdb.jpg"
             alt="K-Beauty Collection"
             onError={(e) => {
               e.target.onerror = null;
-              e.target.src = "/offline-images/3b467745d5a8df60145b.jpg";
+              e.target.src = "./offline-images/3b467745d5a8df60145b.jpg";
             }}
             className="w-full h-full object-cover opacity-40"
           />

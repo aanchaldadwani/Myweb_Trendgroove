@@ -11,7 +11,7 @@ const BRANDS = [
     textColor: "text-blue-600",
 
 
-    bannerImg: "/offline-images/05021180948dd57eea7f.jpg"
+    bannerImg: "./offline-images/05021180948dd57eea7f.jpg"
   },
   {
     name: "The Ordinary",
@@ -19,7 +19,7 @@ const BRANDS = [
     productCount: "20+ Products",
     badge: "Science-Based",
     textColor: "text-slate-600",
-    bannerImg: "/offline-images/2e8654f04b83fd37c7ce.jpg"
+    bannerImg: "./offline-images/2e8654f04b83fd37c7ce.jpg"
   },
   {
     name: "Cosrx",
@@ -27,7 +27,7 @@ const BRANDS = [
     productCount: "18+ Products",
     badge: "K-Beauty",
     textColor: "text-blue-600",
-    bannerImg: "/offline-images/de2ec12c195ed1126e8f.jpg"
+    bannerImg: "./offline-images/de2ec12c195ed1126e8f.jpg"
   },
   {
     name: "Beauty of Joseon",
@@ -35,7 +35,7 @@ const BRANDS = [
     productCount: "15+ Products",
     badge: "K-Beauty",
     textColor: "text-emerald-600",
-    bannerImg: "/offline-images/9603e8531b911b4a4384.jpg"
+    bannerImg: "./offline-images/9603e8531b911b4a4384.jpg"
   },
   {
     name: "L'Oreal Paris",
@@ -43,7 +43,7 @@ const BRANDS = [
     productCount: "22+ Products",
     badge: "Global Icon",
     textColor: "text-amber-600",
-    bannerImg: "/offline-images/3dfc198303bb078b6f86.jpg"
+    bannerImg: "./offline-images/3dfc198303bb078b6f86.jpg"
   },
   {
     name: "Maybelline New York",
@@ -51,7 +51,7 @@ const BRANDS = [
     productCount: "20+ Products",
     badge: "Top Makeup",
     textColor: "text-blue-600",
-    bannerImg: "/offline-images/06e609a40cfe1f18823b.jpg"
+    bannerImg: "./offline-images/06e609a40cfe1f18823b.jpg"
   }
 ];
 
@@ -104,7 +104,7 @@ export default function BrandsSection({ onSelectBrand, activeBrand }) {
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     onError={(e) => {
                       e.target.onerror = null;
-                      e.target.src = '/offline-images/89e41ea9fbe5f2f78ab3.jpg';
+                      e.target.src = './offline-images/89e41ea9fbe5f2f78ab3.jpg';
                     }}
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent" />

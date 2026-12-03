@@ -6,49 +6,49 @@ const CATEGORY_META = {
   "Skincare": {
     title: "Skincare",
     subtitle: "Dermatologist-Approved Cleansers, Serums, Moisturizers & Sunscreens",
-    bannerImg: "/offline-images/a4d6510a98ebd933f90f.jpg",
+    bannerImg: "./offline-images/a4d6510a98ebd933f90f.jpg",
     bgGradient: "from-sky-950 via-slate-900 to-indigo-950",
     subcategories: ["All", "Face Wash & Cleansers", "Serums & Treatments", "Moisturizers & Creams", "Sunscreen & Sun Protection", "Toners & Mists", "Lip Treatments", "Eye Care & Serums"]
   },
   "K-Beauty": {
     title: "K-Beauty",
     subtitle: "Authentic Cosrx, Anua, Beauty of Joseon & Laneige — Glass Skin Formula",
-    bannerImg: "/offline-images/005425ad55d588dda8dc.jpg",
+    bannerImg: "./offline-images/005425ad55d588dda8dc.jpg",
     bgGradient: "from-blue-950 via-pink-900 to-slate-950",
     subcategories: ["All", "Snail Mucin Care", "Heartleaf Soothing Toners", "Korean Sunscreen SPF50+", "Korean Serums & Essences", "K-Beauty Cleansing Oils", "Sheet Masks & Packs"]
   },
   "Makeup & Nails": {
     title: "Makeup & Nails",
     subtitle: "Flawless Foundations, Long-wear Lipsticks, Mascaras & Nail Care",
-    bannerImg: "/offline-images/7cf0baf3ff0132710a7d.jpg",
+    bannerImg: "./offline-images/7cf0baf3ff0132710a7d.jpg",
     bgGradient: "from-purple-950 via-blue-950 to-slate-950",
     subcategories: ["All", "Foundations & BB Creams", "Concealers & Primers", "Lipsticks & Lip Tints", "Mascaras & Eyeliners", "Blushes & Highlighters", "Nail Care & Polish"]
   },
   "Hair Care": {
     title: "Hair Care",
     subtitle: "Nourishing Shampoos, Hydrating Conditioners, Hair Serums & Oils",
-    bannerImg: "/offline-images/2a14023b2517d38cb78f.jpg",
+    bannerImg: "./offline-images/2a14023b2517d38cb78f.jpg",
     bgGradient: "from-amber-950 via-stone-900 to-slate-950",
     subcategories: ["All", "Shampoos", "Conditioners", "Hair Serums & Oils", "Hair Masks & Treatments"]
   },
   "Fragrance": {
     title: "Fragrance",
     subtitle: "Long-Lasting Eau De Parfum, Body Mists & Deodorants for Men & Women",
-    bannerImg: "/offline-images/0a9e767a25376f8294b7.jpg",
+    bannerImg: "./offline-images/0a9e767a25376f8294b7.jpg",
     bgGradient: "from-purple-950 via-slate-900 to-amber-950",
     subcategories: ["All", "Perfumes & Eau De Parfum", "Body Mists", "Deodorants & Body Sprays"]
   },
   "Personal Care": {
     title: "Personal Care",
     subtitle: "Daily Hydrating Body Lotions, Shower Gels & Hand Care",
-    bannerImg: "/offline-images/75a1f88d1e9764b54b4b.jpg",
+    bannerImg: "./offline-images/75a1f88d1e9764b54b4b.jpg",
     bgGradient: "from-emerald-950 via-teal-950 to-slate-950",
     subcategories: ["All", "Body Lotions", "Shower Gels & Washes", "Hand & Foot Care"]
   },
   "Men's Care": {
     title: "Men's Care",
     subtitle: "Deep Charcoal Face Wash, Beard Oils & Daily Moisturizers for Men",
-    bannerImg: "/offline-images/26e3be28216b4e5af702.jpg",
+    bannerImg: "./offline-images/26e3be28216b4e5af702.jpg",
     bgGradient: "from-slate-950 via-zinc-900 to-stone-950",
     subcategories: ["All", "Men's Face Wash", "Beard Care & Oils", "Men's Moisturizers"]
   }
@@ -119,7 +119,7 @@ export default function CategoryPage({
   const meta = CATEGORY_META[parentCategory] || {
     title: categoryName,
     subtitle: `Explore authentic 100% original ${categoryName} in Pakistan`,
-    bannerImg: "/offline-images/a4d6510a98ebd933f90f.jpg",
+    bannerImg: "./offline-images/a4d6510a98ebd933f90f.jpg",
     bgGradient: "from-blue-950 to-slate-900",
     subcategories: ["All"]
   };

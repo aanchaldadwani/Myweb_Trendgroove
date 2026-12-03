@@ -9,6 +9,7 @@ import {
   Package,
   ArrowLeft
 } from 'lucide-react';
+import { API_URL, apiEnabled, saveDemoOrder } from '../config';
 
 export default function CheckoutModal({
   isOpen,
@@ -92,9 +93,26 @@ export default function CheckoutModal({
       100000 + Math.random() * 900000
     )}`;
 
+    if (!apiEnabled) {
+      // Demo mode (no backend): keep the order on this device so it can be tracked
+      saveDemoOrder({
+        order_id: generatedId,
+        status: 'Confirmed – preparing for dispatch',
+        estimated_delivery: '2–4 Business Days',
+        customer: formData.fullName,
+        city: formData.city,
+        total: finalTotal,
+      });
+      setOrderId(generatedId);
+      setOrderTotal(Number(finalTotal) || 0);
+      setStep('success');
+      onClearCart();
+      return;
+    }
+
     try {
       const response = await fetch(
-        'http://localhost:5000/api/orders',
+        `${API_URL}/api/orders`,
         {
           method: 'POST',
           headers: {

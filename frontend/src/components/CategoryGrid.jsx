@@ -7,7 +7,7 @@ export default function CategoryGrid({ onSelectCategory, activeCategory }) {
       name: "Skincare",
       displayName: "Skincare",
       count: "50+ Products",
-      image: "/offline-images/2e8654f04b83fd37c7ce.jpg",
+      image: "./offline-images/2e8654f04b83fd37c7ce.jpg",
       tag: "Dermatologist Approved",
       color: "from-sky-500/80 to-blue-600/80"
     },
@@ -15,7 +15,7 @@ export default function CategoryGrid({ onSelectCategory, activeCategory }) {
       name: "K-Beauty",
       displayName: "K-Beauty",
       count: "30+ Products",
-      image: "/offline-images/6ea798b625f2d605efab.jpg",
+      image: "./offline-images/6ea798b625f2d605efab.jpg",
       tag: "🇰🇷 Korean Glass Skin",
       highlight: true,
       color: "from-pink-500/80 to-indigo-600/80"
@@ -24,7 +24,7 @@ export default function CategoryGrid({ onSelectCategory, activeCategory }) {
       name: "Makeup & Nails",
       displayName: "Makeup & Nails",
       count: "40+ Products",
-      image: "/offline-images/0d83a610f2c61d2a4d33.jpg",
+      image: "./offline-images/0d83a610f2c61d2a4d33.jpg",
       tag: "Trending Shades",
       color: "from-blue-500/80 to-purple-600/80"
     },
@@ -32,7 +32,7 @@ export default function CategoryGrid({ onSelectCategory, activeCategory }) {
       name: "Hair Care",
       displayName: "Hair Care",
       count: "25+ Products",
-      image: "/offline-images/b6e8932f88710544521e.jpg",
+      image: "./offline-images/b6e8932f88710544521e.jpg",
       tag: "Salon Formulas",
       color: "from-amber-500/80 to-orange-600/80"
     },
@@ -40,7 +40,7 @@ export default function CategoryGrid({ onSelectCategory, activeCategory }) {
       name: "Fragrance",
       displayName: "Fragrance",
       count: "30+ Products",
-      image: "/offline-images/88756504bcca1eb66e57.jpg",
+      image: "./offline-images/88756504bcca1eb66e57.jpg",
       tag: "Luxury EDP Scents",
       color: "from-purple-500/80 to-indigo-600/80"
     },
@@ -48,7 +48,7 @@ export default function CategoryGrid({ onSelectCategory, activeCategory }) {
       name: "Personal Care",
       displayName: "Personal Care",
       count: "20+ Products",
-      image: "/offline-images/0ac58223a903a2341ed9.jpg",
+      image: "./offline-images/0ac58223a903a2341ed9.jpg",
       tag: "Daily Spa Bath",
       color: "from-emerald-500/80 to-teal-600/80"
     },
@@ -56,7 +56,7 @@ export default function CategoryGrid({ onSelectCategory, activeCategory }) {
       name: "Men's Care",
       displayName: "Men's Care",
       count: "20+ Products",
-      image: "/offline-images/2e78a989c4c40a03cca7.jpg",
+      image: "./offline-images/2e78a989c4c40a03cca7.jpg",
       tag: "Barbershop Grooming",
       color: "from-slate-700/80 to-zinc-800/80"
     }
@@ -104,7 +104,7 @@ export default function CategoryGrid({ onSelectCategory, activeCategory }) {
                     alt={cat.name}
                     onError={(e) => {
                       e.target.onerror = null;
-                      e.target.src = '/offline-images/a77bae3713d6c0a30e9f.jpg';
+                      e.target.src = './offline-images/a77bae3713d6c0a30e9f.jpg';
                     }}
                     className="w-full h-full object-cover group-hover:scale-110 transition duration-700 ease-out"
                   />

@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { X, User, Mail, Lock, CheckCircle, ArrowRight } from 'lucide-react';
+import { API_URL, apiEnabled } from '../config';
 
 export default function AuthModal({ isOpen, onClose, onLoginSuccess, user }) {
   const [tab, setTab] = useState('login');
@@ -11,11 +12,21 @@ export default function AuthModal({ isOpen, onClose, onLoginSuccess, user }) {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    if (!apiEnabled) {
+      // Demo mode (no backend): sign in on this device only
+      if (!/^\S+@\S+\.\S+$/.test(email)) return alert('Please enter a valid email address.');
+      if (password.length < 6) return alert('Password must be at least 6 characters.');
+      if (tab === 'register' && name.trim().length < 2) return alert('Please enter your full name.');
+      const displayName = tab === 'register' ? name.trim() : email.split('@')[0].replace(/^\w/, (c) => c.toUpperCase());
+      onLoginSuccess({ id: Date.now(), name: displayName, email });
+      onClose();
+      return;
+    }
     try {
       const endpoint =
         tab === 'register'
-          ? 'http://localhost:5000/api/auth/register'
-          : 'http://localhost:5000/api/auth/login';
+          ? `${API_URL}/api/auth/register`
+          : `${API_URL}/api/auth/login`;
 
       const response = await fetch(endpoint, {
         method: 'POST',

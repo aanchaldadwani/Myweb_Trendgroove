@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { X, Search, Truck, CheckCircle2, Clock, MapPin, Package } from 'lucide-react';
+import { API_URL, apiEnabled, loadDemoOrders } from '../config';
 
 export default function OrderTrackingModal({ isOpen, onClose }) {
   const [orderId, setOrderId] = useState('');
@@ -11,9 +12,16 @@ export default function OrderTrackingModal({ isOpen, onClose }) {
   const handleTrack = (e) => {
     e.preventDefault();
     if (!orderId.trim()) return;
+    if (!apiEnabled) {
+      // Demo mode (no backend): orders placed on this device
+      const id = orderId.trim().toUpperCase();
+      const found = loadDemoOrders().find((o) => o.order_id.toUpperCase() === id);
+      setTrackingResult(found || { order_id: id, status: 'Not found – check your order number', estimated_delivery: '—' });
+      return;
+    }
     setLoading(true);
 
-    fetch(`http://localhost:5000/api/orders/${orderId.trim()}`)
+    fetch(`${API_URL}/api/orders/${orderId.trim()}`)
       .then(res => res.json())
       .then(data => {
         setLoading(false);
