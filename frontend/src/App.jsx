@@ -20,6 +20,7 @@ import FAQSection from './components/FAQSection';
 import Footer from './components/Footer';
 
 import { FALLBACK_PRODUCTS } from './data/fallbackProducts';
+import DB_PRODUCTS from './data/dbProducts.json';
 import { API_URL, apiEnabled } from './config';
 import { Filter, SlidersHorizontal, Search, RefreshCw, X, Sparkles } from 'lucide-react';
 
@@ -90,8 +91,10 @@ export default function App() {
 
   // Fetch products from Python REST API endpoint
   useEffect(() => {
+    // Your products exported from MySQL (backend/export_products.py); the built-in list is a last resort.
+    const offlineProducts = DB_PRODUCTS.length ? DB_PRODUCTS : FALLBACK_PRODUCTS;
     if (!apiEnabled) {
-      setProducts(FALLBACK_PRODUCTS);
+      setProducts(offlineProducts);
       setLoading(false);
       return;
     }
@@ -106,7 +109,7 @@ export default function App() {
       })
       .catch((err) => {
         console.log('Backend API fallback engaged:', err);
-        setProducts(FALLBACK_PRODUCTS);
+        setProducts(offlineProducts);
         setLoading(false);
       });
   }, []);
